@@ -118,32 +118,35 @@
 
     <article class="featured-project">
       <div class="featured-media">
-        <button class="card-media fyp-video" data-video="Mxa8zl6f2co" aria-label="Play full ForecastIQ walkthrough video">
-          <img src="https://img.youtube.com/vi/Mxa8zl6f2co/maxresdefault.jpg" alt="ForecastIQ walkthrough video thumbnail"
-               loading="lazy" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/Mxa8zl6f2co/hqdefault.jpg';">
-          <span class="play-badge">▶ Watch full walkthrough</span>
-        </button>
+        <a class="card-media card-media-link" href="https://lepakmakan.com" target="_blank" rel="noopener" aria-label="Open the LepakMakan website">
+          <img src="assets/images/lepakmakan.png" alt="LepakMakan logo with the tagline: What's buka now, near you." loading="lazy">
+          <span class="play-badge">↗ Visit lepakmakan.com</span>
+        </a>
       </div>
 
       <div class="featured-body">
-        <span class="tag tag-featured">Final Year Project</span>
-        <h3>ForecastIQ: AI-Based Food Demand Forecasting</h3>
-        <p>A full-stack Flask web app that lets restaurant operators upload historical
-          sales data and get ML-powered weekly demand forecasts (1/4/8/12-week horizons),
-          recommended prep quantities with an adjustable safety buffer, trend dashboards,
-          manual overrides, and CSV export. It also ships a chat assistant for querying
-          the forecasts. Its answers are grounded in the exact same computed data as the
-          charts, so the narrative can never contradict what's plotted.</p>
+        <span class="tag tag-featured">Founder · Live product</span>
+        <h3>LepakMakan: Malaysian Food Social App</h3>
+        <p>A free mobile app I founded and built on my own, now registered as a business with SSM.
+          It shows which food places are actually open near you, kept right by people who tap
+          "Dah buka" or "Tutup" when they're there. Friends can start a swipe room to agree on where
+          to eat, split the bill by scanning the receipt (read by the Claude API, with per-user limits)
+          and pay each other by DuitNow QR. Check-ins, points, a food passport and a social feed keep
+          people coming back. The backend is PostgreSQL with PostGIS and row-level security on Supabase,
+          holding about 110,000 places imported from OpenStreetMap and Overture Maps; a security-definer
+          spatial query cut map loads from about 0.5 s to 0.1 s. In closed testing on Google Play,
+          launching December 2026. More at
+          <a href="https://lepakmakan.com" target="_blank" rel="noopener">lepakmakan.com</a>.</p>
 
         <ul class="featured-stats">
-          <li><strong data-count="73.22" data-decimals="2">0</strong><span>XGBoost MAE</span></li>
-          <li><strong data-count="456" data-suffix="K+">0</strong><span>training records</span></li>
-          <li><strong data-count="77,51">0 / 0</strong><span>centers / menu items</span></li>
+          <li><strong data-count="110" data-suffix="K+">0</strong><span>places mapped</span></li>
+          <li><strong data-count="554">0</strong><span>automated tests</span></li>
+          <li><strong data-count="56">0</strong><span>app screens</span></li>
         </ul>
 
         <ul class="stack-row" aria-label="Tech stack">
-          <li>Flask</li><li>XGBoost</li><li>Random Forest</li><li>LSTM · PyTorch</li>
-          <li>MySQL</li><li>Flask-Login</li><li>Pytest</li>
+          <li>React Native · Expo</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL · PostGIS</li>
+          <li>Claude API</li><li>EAS Build &amp; Update</li>
         </ul>
       </div>
     </article>
@@ -152,33 +155,30 @@
     <div class="project-grid">
 
       <article class="card card-wide">
-        <a class="card-media card-media-link" href="https://lepakmakan.com" target="_blank" rel="noopener" aria-label="Open the LepakMakan website">
-          <img src="assets/images/lepakmakan.png" alt="LepakMakan logo with the tagline: What's buka now, near you." loading="lazy">
-          <span class="play-badge">↗ Visit lepakmakan.com</span>
-        </a>
+        <button class="card-media" data-video="Mxa8zl6f2co" aria-label="Play full ForecastIQ walkthrough video">
+          <img src="https://img.youtube.com/vi/Mxa8zl6f2co/maxresdefault.jpg" alt="ForecastIQ walkthrough video thumbnail"
+               loading="lazy" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/Mxa8zl6f2co/hqdefault.jpg';">
+          <span class="play-badge">▶ Watch full walkthrough</span>
+        </button>
         <div class="card-body">
-          <span class="tag tag-featured">Founder · Live product</span>
-          <h3>LepakMakan: Malaysian Food Social App</h3>
-          <p>A free mobile app I founded and built on my own, now registered as a business with SSM.
-            It shows which food places are actually open near you, kept right by people who tap
-            "Dah buka" or "Tutup" when they're there. Friends can start a swipe room to agree on where
-            to eat, split the bill by scanning the receipt (read by the Claude API, with per-user limits)
-            and pay each other by DuitNow QR. Check-ins, points, a food passport and a social feed keep
-            people coming back. The backend is PostgreSQL with PostGIS and row-level security on Supabase,
-            holding about 110,000 places imported from OpenStreetMap and Overture Maps; a security-definer
-            spatial query cut map loads from about 0.5 s to 0.1 s. In closed testing on Google Play,
-            launching December 2026. More at
-            <a href="https://lepakmakan.com" target="_blank" rel="noopener">lepakmakan.com</a>.</p>
+          <span class="tag tag-featured">Final Year Project</span>
+          <h3>ForecastIQ: AI-Based Food Demand Forecasting</h3>
+          <p>A full-stack Flask web app that lets restaurant operators upload historical
+            sales data and get ML-powered weekly demand forecasts (1/4/8/12-week horizons),
+            recommended prep quantities with an adjustable safety buffer, trend dashboards,
+            manual overrides, and CSV export. It also ships a chat assistant for querying
+            the forecasts. Its answers are grounded in the exact same computed data as the
+            charts, so the narrative can never contradict what's plotted.</p>
 
           <ul class="featured-stats card-wide-stats">
-            <li><strong data-count="110" data-suffix="K+">0</strong><span>places mapped</span></li>
-            <li><strong data-count="554">0</strong><span>automated tests</span></li>
-            <li><strong data-count="56">0</strong><span>app screens</span></li>
+            <li><strong data-count="73.22" data-decimals="2">0</strong><span>XGBoost MAE</span></li>
+            <li><strong data-count="456" data-suffix="K+">0</strong><span>training records</span></li>
+            <li><strong data-count="77,51">0 / 0</strong><span>centers / menu items</span></li>
           </ul>
 
           <ul class="stack-row" aria-label="Tech stack">
-            <li>React Native · Expo</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL · PostGIS</li>
-            <li>Claude API</li><li>EAS Build &amp; Update</li>
+            <li>Flask</li><li>XGBoost</li><li>Random Forest</li><li>LSTM · PyTorch</li>
+            <li>MySQL</li><li>Flask-Login</li><li>Pytest</li>
           </ul>
         </div>
       </article>
